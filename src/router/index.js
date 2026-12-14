@@ -9,12 +9,14 @@ const router = createRouter({
         {
             path: '/',
             name: 'home',
-            component: Home
+            component: Home,
+            meta: { title: 'Jovel Luna — Full Stack Developer' }
         },
         {
             path: '/projects',
             name: 'projects',
-            component: Projects
+            component: Projects,
+            meta: { title: 'Projects & Case Studies — Jovel Luna' }
         },
         {
             path: '/:pathMatch(.*)*',
@@ -41,6 +43,10 @@ const router = createRouter({
             return { top: 0 }
         }
     }
+})
+
+router.afterEach((to) => {
+    document.title = to.meta.title ?? 'Jovel Luna — Full Stack Developer'
 })
 
 export default router

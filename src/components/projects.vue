@@ -8,7 +8,7 @@
           Portfolio
         </div>
 
-        <h2>Projects</h2>
+        <h1>Projects &amp; case studies</h1>
 
         <p>
           Independent projects I designed and built on my own, alongside
